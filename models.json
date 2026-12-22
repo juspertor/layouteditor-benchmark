@@ -1,0 +1,106 @@
+[
+  {
+    "id": "gpt",
+    "kind": "openai",
+    "base_url": "https://api.openai.com/v1",
+    "model": "gpt-6.2-sol",
+    "key_env": ["OPENAI_API_KEY"],
+    "openrouter_model": "openai/gpt-6.2-sol"
+  },
+  {
+    "id": "gemini",
+    "kind": "gemini",
+    "base_url": "https://generativelanguage.googleapis.com/v1beta/openai",
+    "model": "gemini-4-neon",
+    "key_env": ["GEMINI_API_KEY", "GOOGLE_API_KEY"],
+    "openrouter_model": "google/gemini-4-neon"
+  },
+  {
+    "id": "claude",
+    "kind": "anthropic",
+    "base_url": "https://api.anthropic.com/v1",
+    "model": "claude-sonnet-5-5",
+    "key_env": ["ANTHROPIC_API_KEY"],
+    "openrouter_model": "anthropic/claude-sonnet-5.5"
+  },
+  {
+    "id": "grok",
+    "kind": "grok",
+    "base_url": "https://api.x.ai/v1",
+    "model": "grok-4.7",
+    "key_env": ["XAI_API_KEY"],
+    "openrouter_model": "x-ai/grok-4.7"
+  },
+  {
+    "id": "deepseek",
+    "kind": "deepseek",
+    "base_url": "https://api.deepseek.com",
+    "model": "deepseek-flash",
+    "key_env": ["DEEPSEEK_API_KEY"],
+    "openrouter_model": "deepseek/deepseek-v4.1-flash"
+  },
+  {
+    "id": "muse",
+    "kind": "openrouter",
+    "base_url": "https://openrouter.ai/api/v1",
+    "model": "meta/muse-wonder",
+    "key_env": ["OPENROUTER_API_KEY"],
+    "key_id": "openrouter"
+  },
+  {
+    "id": "glimmer",
+    "kind": "openrouter",
+    "base_url": "https://openrouter.ai/api/v1",
+    "model": "meta/muse-glimmer-1.5",
+    "key_env": ["OPENROUTER_API_KEY"],
+    "key_id": "openrouter"
+  },
+  {
+    "id": "gemma",
+    "kind": "openrouter",
+    "base_url": "https://openrouter.ai/api/v1",
+    "model": "google/gemma-4-31b-it",
+    "key_env": ["OPENROUTER_API_KEY"],
+    "key_id": "openrouter"
+  },
+  {
+    "id": "qwen",
+    "kind": "openrouter",
+    "base_url": "https://openrouter.ai/api/v1",
+    "model": "qwen/qwen4-max",
+    "key_env": ["OPENROUTER_API_KEY"],
+    "key_id": "openrouter"
+  },
+  {
+    "id": "opus",
+    "kind": "openrouter",
+    "base_url": "https://openrouter.ai/api/v1",
+    "model": "anthropic/claude-opus-5.5",
+    "key_env": ["OPENROUTER_API_KEY"],
+    "key_id": "openrouter"
+  },
+  {
+    "id": "ollama",
+    "kind": "local",
+    "base_url": "http://127.0.0.1:11434/v1",
+    "model": "qwen4:35b-a3b",
+    "key_env": [],
+    "key_optional": true
+  },
+  {
+    "id": "glimmer-ollama",
+    "kind": "local",
+    "base_url": "http://127.0.0.1:11434/v1",
+    "model": "muse-glimmer-1.5:30b",
+    "key_env": [],
+    "key_optional": true
+  },
+  {
+    "id": "local",
+    "kind": "local",
+    "base_url": "http://127.0.0.1:11434/v1",
+    "model": "",
+    "key_env": [],
+    "key_optional": true
+  }
+]

@@ -1,0 +1,7 @@
+keys.json
+.env
+__pycache__/
+*.pyc
+results/*
+!results/summary.json
+!results/summary.csv

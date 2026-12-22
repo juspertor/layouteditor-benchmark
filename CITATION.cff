@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+title: LayoutEditor language-model benchmark
+message: If you use this benchmark, please cite it as below.
+type: software
+authors:
+  - name: juspertor
+date-released: 2026-12-19
+license: MIT
+abstract: >-
+  Harness, public tasks and oracles for measuring how language models
+  solve LayoutEditor layout tasks through the MCP tools. Levels 1 to 7
+  are published. Level 8 is withheld.
+keywords:
+  - LayoutEditor
+  - benchmark
+  - language models
+  - MCP
+url: https://layouteditor.org/layout/ai/language-models
+repository-code: https://github.com/juspertor/layouteditor-benchmark

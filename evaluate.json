@@ -1,0 +1,36 @@
+{
+  "catalog_tasks": 57,
+  "primary_profile": "console",
+  "notes": [
+    "For each model and task, the last valid attempt counts.",
+    "Technical errors do not count: HTTP errors, quota, missing thought_signature, credit limit, connection abort.",
+    "A retry was scored only after such a technical error.",
+    "This public catalog contains the 57 tasks of levels 1 to 7. Level 8 is withheld.",
+    "Grok 4.7 levels 1 to 6 of the published 19 December 2026 results used profile grok-build-mcp with all MCP tools, without token or cost measurement."
+  ],
+  "technical_patterns": [
+    "HTTP 4",
+    "HTTP 5",
+    "thought_signature",
+    "exceeded your current quota",
+    "in_flight_budget",
+    "missing API key",
+    "RESOURCE_EXHAUSTED",
+    "Connection reset"
+  ],
+  "labels": {
+    "gpt": "GPT 6.2 Sol",
+    "gemini": "Gemini 4 Neon",
+    "claude": "Claude Sonnet 5.5",
+    "grok": "Grok 4.7",
+    "deepseek": "DeepSeek Flash",
+    "muse": "Muse Wonder",
+    "glimmer": "Muse Glimmer 1.5",
+    "glimmer-ollama": "Ollama Muse Glimmer 1.5",
+    "gemma": "Gemma 4 31B",
+    "qwen": "Qwen 4 Max",
+    "opus": "Claude Opus 5.5",
+    "ollama": "Ollama Qwen4 35B-A3B",
+    "local": "Local"
+  }
+}
